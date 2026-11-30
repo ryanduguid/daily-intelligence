@@ -8,3 +8,6 @@ __pycache__/
 *.db
 .DS_Store
 .venv/
+.coverage
+.coverage.*
+coverage.lcov
